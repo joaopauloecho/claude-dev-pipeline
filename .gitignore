@@ -1,0 +1,3 @@
+# Mantém a pasta de handoff, ignora os arquivos gerados em cada execução
+.pipeline/*
+!.pipeline/.gitkeep
