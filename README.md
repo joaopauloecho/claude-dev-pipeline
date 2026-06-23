@@ -22,7 +22,7 @@ mkdir -p /caminho/do/seu/projeto/.pipeline
 É só clonar este repo e trabalhar dentro dele.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/claude-dev-pipeline.git
+git clone https://github.com/joaopauloecho/claude-dev-pipeline.git
 cd claude-dev-pipeline
 ```
 
